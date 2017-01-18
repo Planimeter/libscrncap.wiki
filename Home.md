@@ -1,1 +1,1 @@
-Welcome to the libscap wiki!
+Welcome to the libscrncap wiki!
